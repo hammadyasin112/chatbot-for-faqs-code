@@ -1,0 +1,724 @@
+{
+  "faqs": [
+    {
+      "id": 1,
+      "question": "How do I reset my password?",
+      "answer": "To reset your password, click the 'Forgot Password' link on the login page. Enter your registered email address and we will send you a reset link within 2 minutes. Check your spam folder if you do not see it in your inbox.",
+      "category": "Account"
+    },
+    {
+      "id": 2,
+      "question": "I am locked out of my account. How can I log in?",
+      "answer": "If you fail to enter the correct password five consecutive times, your account will be temporarily locked for 15 minutes for security. You can either wait for the lock to expire or click the 'Forgot Password' link to reset your password and unlock your account immediately.",
+      "category": "Account"
+    },
+    {
+      "id": 3,
+      "question": "How do I sign up for a new account?",
+      "answer": "You can sign up for a new account by clicking the 'Sign Up' button in the top-right corner of our website. You can register using your work email address or directly log in using your Google or GitHub account. A confirmation email will be sent to complete your account setup.",
+      "category": "Account"
+    },
+    {
+      "id": 4,
+      "question": "Can I delete my account permanently?",
+      "answer": "Yes, you can permanently delete your account by navigating to Settings > Account > Danger Zone and selecting 'Delete Account'. Please note that this action is irreversible and all your projects, files, and personal data will be permanently wiped from our active servers.",
+      "category": "Account"
+    },
+    {
+      "id": 5,
+      "question": "How do I enable two-factor authentication (2FA)?",
+      "answer": "To enable two-factor authentication, go to your Account Settings, select the 'Security' tab, and click 'Configure 2FA'. Use an authenticator app like Google Authenticator or Authy to scan the QR code, then enter the verification code to activate it. Make sure to download and save your backup codes in a secure place.",
+      "category": "Account"
+    },
+    {
+      "id": 6,
+      "question": "What should I do if I lose my 2FA device?",
+      "answer": "If you lose your two-factor authentication device, you can log in using one of the backup recovery codes provided during the initial 2FA setup. If you do not have your recovery codes, please contact our support team and go through the manual identity verification process to recover your account.",
+      "category": "Account"
+    },
+    {
+      "id": 7,
+      "question": "How do I change my registered email address?",
+      "answer": "To change your email address, log in and navigate to Settings > Account > Profile. Enter your new email address and confirm your current password to save the changes. You will receive verification links at both your old and new email addresses to complete the security process.",
+      "category": "Account"
+    },
+    {
+      "id": 8,
+      "question": "Where can I view active sessions on my account?",
+      "answer": "You can view all active sessions on your account by going to Settings > Security > Active Sessions. This dashboard lists the devices, approximate locations, IP addresses, and browsers currently logged into your account. You can instantly log out of individual sessions or terminate all other active sessions with a single click.",
+      "category": "Account"
+    },
+    {
+      "id": 9,
+      "question": "How do I update my profile details like photo and name?",
+      "answer": "To update your profile details, navigate to Settings > Account > Profile. Here you can upload a new avatar image (JPEG, PNG, up to 2MB), modify your display name, and add your job title or department. Click 'Save Changes' at the bottom of the page to apply the updates across the workspace.",
+      "category": "Account"
+    },
+    {
+      "id": 10,
+      "question": "Can I merge two separate TaskFlow accounts?",
+      "answer": "Unfortunately, we do not support merging two separate accounts at this time. However, you can export your task data from one account as a CSV or JSON file and import it into the other account. If you need assistance moving your subscription licenses between accounts, please contact billing support.",
+      "category": "Account"
+    },
+    {
+      "id": 11,
+      "question": "How do I transfer account ownership to someone else?",
+      "answer": "To transfer account ownership of a workspace, the current Owner must go to Settings > Team Management, select the team member they wish to assign as the new owner, and click 'Change Role to Owner'. You will be asked to confirm this high-privilege action using your password or 2FA verification. The original owner's role will automatically change to Admin.",
+      "category": "Account"
+    },
+    {
+      "id": 12,
+      "question": "Why didn't I receive my account confirmation email?",
+      "answer": "If you did not receive your confirmation email, first check your spam, junk, or promotional folders. Verify that your email address was entered correctly during registration. You can request a resend from the login screen, or add no-reply@taskflow.com to your email whitelist to ensure delivery.",
+      "category": "Account"
+    },
+    {
+      "id": 13,
+      "question": "What payment methods do you accept?",
+      "answer": "We accept all major credit and debit cards, including Visa, Mastercard, American Express, and Discover. We also support PayPal, Apple Pay, and Google Pay. For enterprise annual plans, we can arrange billing via bank transfers or purchase orders.",
+      "category": "Billing"
+    },
+    {
+      "id": 14,
+      "question": "What is your refund policy?",
+      "answer": "We offer a 14-day money-back guarantee for all monthly and annual subscription plans. If you are unsatisfied with our service, you can request a full refund within 14 days of your initial purchase by contacting our billing support. Refunds typically take 5-10 business days to appear on your bank statement.",
+      "category": "Billing"
+    },
+    {
+      "id": 15,
+      "question": "Where can I view and download my invoices?",
+      "answer": "All your billing invoices can be viewed and downloaded by going to Settings > Billing & Invoices. You will find a list of all past transactions with 'Download PDF' buttons next to each statement. You can also configure an additional email address to receive these invoices automatically.",
+      "category": "Billing"
+    },
+    {
+      "id": 16,
+      "question": "What subscription plans do you offer?",
+      "answer": "We offer three main subscription tiers: Free (basic task management for up to 3 users), Pro ($12/user/month, billed monthly or annually, adding automations and unlimited integrations), and Enterprise (custom pricing, adding dedicated support, single sign-on, and custom SLA agreements). Details can be found on our Pricing page.",
+      "category": "Billing"
+    },
+    {
+      "id": 17,
+      "question": "How do I cancel my subscription?",
+      "answer": "To cancel your subscription, go to Settings > Billing, scroll down to your plan details, and click the 'Cancel Subscription' link. Your plan will remain active until the end of the current billing cycle, at which point your account will downgrade to the Free tier and you will not be charged again.",
+      "category": "Billing"
+    },
+    {
+      "id": 18,
+      "question": "How can I update my billing information or credit card details?",
+      "answer": "To update your credit card or billing details, navigate to Settings > Billing and click the 'Update Payment Method' button. Enter your new card information, billing address, and click save. The new card will be charged automatically on your next billing cycle.",
+      "category": "Billing"
+    },
+    {
+      "id": 19,
+      "question": "What happens if my payment fails?",
+      "answer": "If your subscription renewal payment fails, we will notify you by email immediately and retry the charge three times over a 7-day grace period. During this grace period, your account access will remain active. If payment is still not received after 7 days, your account will be temporarily suspended until billing details are updated.",
+      "category": "Billing"
+    },
+    {
+      "id": 20,
+      "question": "Do you offer discounts for non-profit organizations or students?",
+      "answer": "Yes, we support education and non-profit initiatives. We offer a 50% discount on Pro plans for verified educational institutions, students, and registered non-profit organizations. To apply, please fill out the discount application form in our help center and attach proof of status.",
+      "category": "Billing"
+    },
+    {
+      "id": 21,
+      "question": "Can I switch billing cycles from monthly to annual?",
+      "answer": "Yes, you can switch from monthly to annual billing at any time by navigating to Settings > Billing > Manage Subscription. By switching to annual billing, you will receive a 20% discount on the total cost. The change will take effect immediately, and a prorated amount will be applied to your account.",
+      "category": "Billing"
+    },
+    {
+      "id": 22,
+      "question": "Are there tax charges applied to my invoice?",
+      "answer": "Tax charges (VAT, GST, or local sales tax) are applied based on your billing address and tax regulations in your jurisdiction. Businesses in the EU or other supported regions can enter their valid VAT ID during checkout or in Settings > Billing to exempt themselves from local sales taxes.",
+      "category": "Billing"
+    },
+    {
+      "id": 23,
+      "question": "What currencies do you support for billing?",
+      "answer": "We currently bill in USD ($), EUR (€), GBP (£), and CAD ($). If your local currency is not listed, your bank will automatically convert the charge at the current exchange rate. You can change your preferred billing currency in Settings > Billing before starting a subscription.",
+      "category": "Billing"
+    },
+    {
+      "id": 24,
+      "question": "How do I purchase additional licenses for my team?",
+      "answer": "To add seats to your team plan, go to Settings > Team Management and click the 'Add Licenses' button. Enter the number of new seats you want to purchase and click confirm. The prorated cost for the remainder of your billing cycle will be charged to your card immediately.",
+      "category": "Billing"
+    },
+    {
+      "id": 25,
+      "question": "The web app is showing a blank page and not loading. What should I do?",
+      "answer": "If you encounter a blank screen, it is usually caused by cached browser files or extension conflicts. Try hard-refreshing the page (Ctrl + F5 on Windows or Cmd + Shift + R on Mac) or opening the app in an Incognito/Private window. If the issue persists, please check your network connection and clear your browser cookies.",
+      "category": "Technical"
+    },
+    {
+      "id": 26,
+      "question": "Why is the application running slow?",
+      "answer": "Slow performance can occur due to a heavy load of concurrent operations, slow local network speeds, or a large volume of active data elements in a single view. We recommend closing unnecessary tabs, ensuring your browser is updated to the latest version, or turning off heavy real-time data syncs in your workspace settings.",
+      "category": "Technical"
+    },
+    {
+      "id": 27,
+      "question": "Which web browsers are officially supported?",
+      "answer": "Our application is optimized for the latest two versions of Google Chrome, Mozilla Firefox, Apple Safari, and Microsoft Edge. We do not officially support outdated browsers such as Internet Explorer or older legacy versions of Edge, as they lack modern JavaScript features required for our interface.",
+      "category": "Technical"
+    },
+    {
+      "id": 28,
+      "question": "Do you have a mobile app?",
+      "answer": "Yes, we have native mobile applications available for both iOS and Android platforms. You can download them directly from the Apple App Store or Google Play Store by searching for our product name. The mobile app syncs with the desktop version in real time and supports offline editing.",
+      "category": "Technical"
+    },
+    {
+      "id": 29,
+      "question": "What should I do if I get an API error or Server Error 500?",
+      "answer": "An HTTP 500 error code indicates a temporary issue on our server side. If you see this error, please wait a minute and try reloading the page, as it is often resolved during automatic server failovers. If the error persists for more than 15 minutes, please report it to support along with the timestamp and action you performed.",
+      "category": "Technical"
+    },
+    {
+      "id": 30,
+      "question": "My real-time connection keeps dropping. How do I fix websocket issues?",
+      "answer": "Websocket disconnects are usually caused by aggressive corporate firewalls, VPN configurations, or proxy servers blocking persistent connections. Try disabling your VPN momentarily to see if the connection stabilizes, or contact your network administrator to ensure websocket connections (port 443) are allowed.",
+      "category": "Technical"
+    },
+    {
+      "id": 31,
+      "question": "How do I clear my browser cache for troubleshooting?",
+      "answer": "To clear your cache in Chrome or Edge, press Ctrl + Shift + Delete (Cmd + Shift + Delete on Mac), select 'Cached images and files', and click 'Clear data'. In Safari, go to Develop > Empty Caches in the top menu bar. Clearing cache forces the browser to download the latest updates of our software.",
+      "category": "Technical"
+    },
+    {
+      "id": 32,
+      "question": "Does the app support offline mode?",
+      "answer": "Yes, the mobile apps and the desktop app support basic offline capabilities. You can view tasks, edit descriptions, and check off items while offline. Your changes are stored locally in the secure cache and will be automatically synchronized with our main database once an active internet connection is re-established.",
+      "category": "Technical"
+    },
+    {
+      "id": 33,
+      "question": "What should I do if my uploads fail repeatedly?",
+      "answer": "If your file uploads fail, first confirm that the file does not exceed your plan's file size limit (10MB for Free, 250MB for Pro). Check that you have a stable network connection, and ensure you are not uploading unsupported file types. If you are behind a corporate network, make sure they do not restrict uploads.",
+      "category": "Technical"
+    },
+    {
+      "id": 34,
+      "question": "Is there a standalone desktop app available?",
+      "answer": "Yes, we offer a desktop application for macOS (Apple Silicon and Intel) and Windows. You can download the desktop application from our website under Downloads. The desktop app provides system notification integrations, offline support, and dedicated window frame shortcuts.",
+      "category": "Technical"
+    },
+    {
+      "id": 35,
+      "question": "Why am I not receiving push notifications on my browser?",
+      "answer": "Ensure that notifications are enabled in your Account Settings > Notifications. Additionally, click the lock icon in your browser's address bar and check that permission for notifications is set to 'Allow'. Also verify that your system is not in Focus Assist or Do Not Disturb mode.",
+      "category": "Technical"
+    },
+    {
+      "id": 36,
+      "question": "How do I troubleshoot rendering lag on kanban boards?",
+      "answer": "If a board is lagging, try collapsing completed columns or applying filter filters to reduce the number of visible cards. Lag is often caused by rendering hundreds of cards at once. Turning off card cover images in Customize Board settings will also significantly improve performance.",
+      "category": "Technical"
+    },
+    {
+      "id": 37,
+      "question": "How do I create and manage automation rules?",
+      "answer": "To create an automation rule, go to your project page and click the 'Automations' tab at the top. Click 'Create Rule' to open our visual builder, where you can select a trigger (e.g., 'Task Status Changes'), set optional conditions, and define an action (e.g., 'Send Slack Notification'). Save the rule to activate it instantly.",
+      "category": "Features"
+    },
+    {
+      "id": 38,
+      "question": "What are the account limits for users and projects?",
+      "answer": "On the Free plan, you are limited to 3 active users and 3 projects. The Pro plan removes user and project limits entirely, offering unlimited workspaces. Enterprise plans add customizable limits, advanced team grouping, and high-frequency automation run allocations.",
+      "category": "Features"
+    },
+    {
+      "id": 39,
+      "question": "What is the maximum file size for uploads?",
+      "answer": "The maximum file size limit for a single upload is 10 MB on the Free tier, 250 MB on the Pro tier, and up to 5 GB on the Enterprise tier. Supported files include documents, images, videos, and zip files, which are all scanned for malware during upload.",
+      "category": "Features"
+    },
+    {
+      "id": 40,
+      "question": "Which third-party integrations do you support?",
+      "answer": "We support native integrations with Slack, Microsoft Teams, GitHub, GitLab, Google Drive, Dropbox, Jira, and Figma. Integrations can be enabled in Settings > Integrations. Our Pro and Enterprise plans allow you to integrate unlimited tools simultaneously.",
+      "category": "Features"
+    },
+    {
+      "id": 41,
+      "question": "Can I access your REST API and generate API keys?",
+      "answer": "Yes, developer API access is available on Pro and Enterprise plans. You can generate and manage your API keys by going to Settings > Developer Options. Complete documentation for our REST API endpoints, request formats, and rate limits can be found at api-docs.taskflow.com.",
+      "category": "Features"
+    },
+    {
+      "id": 42,
+      "question": "How can I bulk export my task data?",
+      "answer": "You can export your project data by going to Project Settings > Import/Export. We support exporting data in CSV, JSON, and Microsoft Excel formats. A download link containing your project dashboard, comments, and task histories will be emailed to you as a ZIP file within a few minutes.",
+      "category": "Features"
+    },
+    {
+      "id": 43,
+      "question": "How do roles and permissions work for team members?",
+      "answer": "We support four default roles: Owner (full administrative access), Admin (can manage users and billing), Member (can create and edit tasks), and Guest (read-only access). Custom roles with granular permission policies can be created and managed under Settings > Team Management on Enterprise plans.",
+      "category": "Features"
+    },
+    {
+      "id": 44,
+      "question": "Does the app have a timeline or Gantt chart view?",
+      "answer": "Yes, we support timeline and Gantt views on Pro and Enterprise plans. You can switch to these views by clicking the 'Timeline' option in the view selector at the top-right of your board dashboard. Here you can plan task sequences, link task dependencies, and track project deadlines visually.",
+      "category": "Features"
+    },
+    {
+      "id": 45,
+      "question": "How do I archiving a project or restore an archived board?",
+      "answer": "To archive a project, open the project, click settings, and select 'Archive Project'. This stops notifications and hides the board. You can restore archived projects by going to Settings > Archive, finding the project in the list, and clicking the 'Restore' action.",
+      "category": "Features"
+    },
+    {
+      "id": 46,
+      "question": "Is there a template gallery I can use to set up projects quickly?",
+      "answer": "Yes, we have a robust library of pre-built templates for software development, marketing, HR, and sales pipelines. You can access it by clicking 'New Project' and selecting 'Start with a Template'. You can also create and share custom organizational templates on Pro plans.",
+      "category": "Features"
+    },
+    {
+      "id": 47,
+      "question": "How does the global search feature work?",
+      "answer": "You can access global search by pressing Ctrl + K (Cmd + K on Mac) or clicking the search box in the header. The search indexes task titles, descriptions, comments, tags, and attachments. You can refine your search results by creator, date, project, or status.",
+      "category": "Features"
+    },
+    {
+      "id": 48,
+      "question": "How do I create and manage recurring tasks?",
+      "answer": "To make a task recur, click the 'Recurring Options' button inside the task details view. You can set the frequency to daily, weekly, monthly, or on specific weekdays. The system will automatically spawn a new copy of the task once the previous instance is marked as complete.",
+      "category": "Features"
+    },
+    {
+      "id": 49,
+      "question": "How can I contact your support team?",
+      "answer": "You can contact our support team by opening a ticket directly in the app via the 'Help & Support' button in the bottom-left corner. Alternatively, you can email us at support@taskflow.com. We also offer 24/7 priority live chat for Pro and Enterprise users.",
+      "category": "Support"
+    },
+    {
+      "id": 50,
+      "question": "What is the typical response time for support tickets?",
+      "answer": "For Free tier users, we respond within 48 business hours. Pro tier subscribers receive priority support with response times under 12 hours. Enterprise customers are backed by an SLA guarantee, offering 24/7/365 coverage and responses within 1 hour for urgent production issues.",
+      "category": "Support"
+    },
+    {
+      "id": 51,
+      "question": "What are your live chat hours?",
+      "answer": "Our live chat is available 24/7 for Pro and Enterprise subscribers. For users on the Free tier, live chat support is open Monday through Friday, from 9:00 AM to 6:00 PM EST. You can start a live chat session by clicking the blue chat bubble in the bottom right corner of the dashboard.",
+      "category": "Support"
+    },
+    {
+      "id": 52,
+      "question": "How do I check the status of my open support tickets?",
+      "answer": "You can monitor all your active and resolved tickets by visiting our Help Center and clicking on the 'My Tickets' link. Here, you can view conversations, submit replies, upload attachments, and mark issues as resolved. You will also receive email updates whenever a support agent replies.",
+      "category": "Support"
+    },
+    {
+      "id": 53,
+      "question": "How can I escalate an urgent support issue?",
+      "answer": "If you are facing a critical system outage or blocker, you can escalate your ticket by checking the 'High/Critical Priority' box when creating a ticket or selecting 'Escalate Ticket' on an active conversation. This flags your request to our senior engineering team and on-call managers immediately.",
+      "category": "Support"
+    },
+    {
+      "id": 54,
+      "question": "Do you have a community forum or self-service help center?",
+      "answer": "Yes, we have a comprehensive help center at support.taskflow.com containing step-by-step guides, video tutorials, and API documentation. We also host an active developer community forum at community.taskflow.com where users share tips, automation recipes, and request new features.",
+      "category": "Support"
+    },
+    {
+      "id": 55,
+      "question": "Can I schedule a call or screen share with a support agent?",
+      "answer": "Direct phone support and Zoom screenshare sessions are available exclusively on our Enterprise plans. Pro customers can request screenshares if they are troubleshooting highly complex bugs. Free tier users are supported via email and help ticket channels only.",
+      "category": "Support"
+    },
+    {
+      "id": 56,
+      "question": "How do I report a security vulnerability?",
+      "answer": "We take safety and security very seriously. If you discover a vulnerability, please do not post it publicly. Send a detailed report to security@taskflow.com. We operate a bug bounty program and will investigate your report, communicate fixes, and issue rewards based on our disclosure guidelines.",
+      "category": "Support"
+    },
+    {
+      "id": 57,
+      "question": "How do I request a new feature?",
+      "answer": "You can request features by submitting them to our public feedback board at feedback.taskflow.com. Here you can search for existing ideas, vote on requests from other members, and write your own suggestions. Our product management team reviews these requests monthly.",
+      "category": "Support"
+    },
+    {
+      "id": 58,
+      "question": "What happens if a ticket is marked resolved but I still need help?",
+      "answer": "If your ticket was marked as resolved but the issue persists, simply reply to the confirmation email or click the 'Reopen Ticket' button in the Help Center. This will instantly reactivate the ticket and notify the support agent who was previously handling your issue.",
+      "category": "Support"
+    },
+    {
+      "id": 59,
+      "question": "Do you offer developer support for custom integrations?",
+      "answer": "Developer-to-developer support is available for teams on our Enterprise plan. Pro tier teams can access api-docs.taskflow.com or seek help on our community forum, where our developers and community experts answer code questions regarding custom scripts and integrations.",
+      "category": "Support"
+    },
+    {
+      "id": 60,
+      "question": "Where can I view release notes and updates?",
+      "answer": "We publish release notes monthly detailing new features, fixes, and performance improvements. You can view these updates directly inside the app by clicking the 'Gift' icon in the top header or visiting changelog.taskflow.com on our public website.",
+      "category": "Support"
+    },
+    {
+      "id": 61,
+      "question": "What is TaskFlow and what does it do?",
+      "answer": "TaskFlow is an all-in-one project management and workflow automation platform designed to help teams collaborate, track tasks, and automate repetitive processes. It combines boards, lists, timelines, and documents with a powerful, code-free automation engine to boost team efficiency.",
+      "category": "General"
+    },
+    {
+      "id": 62,
+      "question": "How does pricing work after the trial ends?",
+      "answer": "After your trial ends, you can choose to enter a payment method to keep your Pro features active, or your workspace will be automatically downgraded to the Free tier. We charge on a per-user, per-month basis, and you will only be billed for the number of active users in your workspace.",
+      "category": "General"
+    },
+    {
+      "id": 63,
+      "question": "Do you offer a free trial, and what features are included?",
+      "answer": "Yes, we offer a 14-day free trial of our Pro plan with no credit card required. The trial includes access to unlimited projects, advanced reporting, custom templates, third-party integrations, and up to 1,000 automation runs. You can invite your entire team to the trial to test collaboration.",
+      "category": "General"
+    },
+    {
+      "id": 64,
+      "question": "How do you protect my data and ensure privacy?",
+      "answer": "We take data privacy very seriously. All data is encrypted in transit using TLS 1.3 and at rest using AES-256 encryption. We are SOC 2 Type II certified and fully compliant with GDPR regulations, meaning your data is stored in secure, geographically redundant data centers with strict access controls.",
+      "category": "General"
+    },
+    {
+      "id": 65,
+      "question": "Where can I read your Terms of Service and Privacy Policy?",
+      "answer": "You can read our complete Terms of Service and Privacy Policy by scrolling to the footer of our homepage and clicking the 'Terms' or 'Privacy' links. They are also available directly at taskflow.com/terms and taskflow.com/privacy, detailing our compliance, security measures, and policies.",
+      "category": "General"
+    },
+    {
+      "id": 66,
+      "question": "Do you have a system status page to monitor downtime?",
+      "answer": "Yes, we maintain a public status page at status.taskflow.com. This page displays real-time operational status for all our services, API response times, database latency, and a historical log of any scheduled maintenance windows or past incidents. You can also subscribe to email notifications for alerts.",
+      "category": "General"
+    },
+    {
+      "id": 67,
+      "question": "Can I use TaskFlow for personal task management?",
+      "answer": "Absolutely! TaskFlow is highly popular for personal projects, academic planning, and freelance work. Our Free plan provides all basic board, checklist, and calendar features, making it highly effective for individual users who do not require advanced team automations.",
+      "category": "General"
+    },
+    {
+      "id": 68,
+      "question": "Where are your servers located?",
+      "answer": "Our primary application servers and databases are hosted on Amazon Web Services (AWS) in the US East (N. Virginia) region. We also utilize a global Content Delivery Network (CDN) to cache media files, avatars, and assets closer to your physical location, minimizing latency globally.",
+      "category": "General"
+    },
+    {
+      "id": 69,
+      "question": "Is TaskFlow GDPR compliant?",
+      "answer": "Yes, we are fully GDPR compliant. We maintain strict compliance controls regarding data collection, storage, and customer rights. If you wish to execute a Data Processing Addendum (DPA) or request data deletion under your GDPR rights, please contact our support desk.",
+      "category": "General"
+    },
+    {
+      "id": 70,
+      "question": "Does TaskFlow offer self-hosted or on-premise installation?",
+      "answer": "No, we only operate as a multi-tenant Software-as-a-Service (SaaS) cloud application. This model ensures all security updates, performance optimizations, and new features are deployed instantly to all clients. We do not provide self-hosted or private server deployment packages.",
+      "category": "General"
+    },
+    {
+      "id": 71,
+      "question": "How do I subscribe to your newsletter or product announcements?",
+      "answer": "You are automatically subscribed to essential product updates and newsletters when you create an account. You can manage your subscription preferences, opt-out of promotional marketing updates, or choose what category of product emails you receive by going to Settings > Notifications.",
+      "category": "General"
+    },
+    {
+      "id": 72,
+      "question": "Who founded TaskFlow and where is the company based?",
+      "answer": "TaskFlow was founded in 2021 by a team of project managers and software engineers frustrated with existing complex tooling. The company is headquartered in San Francisco, California, and operates under a remote-first work policy with teammates in 12 countries.",
+      "category": "General"
+    },
+    {
+      "id": 73,
+      "question": "What is your SOC 2 certification status?",
+      "answer": "We maintain an active SOC 2 Type II security certification. Our compliance audits are conducted annually by independent third-party assessors. The audit reports verify that our security controls, database access audits, server host monitor setups, and disaster recovery processes conform to AICPA trust principles.",
+      "category": "Security"
+    },
+    {
+      "id": 74,
+      "question": "Is all my uploaded data encrypted?",
+      "answer": "Yes, we employ robust encryption standards. All files and data are encrypted during transit using Transport Layer Security (TLS 1.3) protocols. Once at rest, files and databases are secured using Advanced Encryption Standard (AES-256) cryptographic keys managed by AWS KMS.",
+      "category": "Security"
+    },
+    {
+      "id": 75,
+      "question": "How do you protect your servers against DDoS attacks?",
+      "answer": "We utilize enterprise-grade cloud firewalls and web application firewalls (WAF) to detect and absorb Distributed Denial of Service (DDoS) attacks. We partner with Cloudflare to screen traffic at our borders, ensuring that malicious traffic is filtered out before it hits our application load balancers.",
+      "category": "Security"
+    },
+    {
+      "id": 76,
+      "question": "Does the system support automatic session timeouts?",
+      "answer": "Yes, automatic session timeouts can be configured by administrators on Pro and Enterprise accounts. Under Settings > Security, admins can choose to terminate active user sessions after a period of inactivity ranging from 1 hour to 14 days, preventing unauthorized physical access to workstations.",
+      "category": "Security"
+    },
+    {
+      "id": 77,
+      "question": "Can I see my login history and IP logs?",
+      "answer": "Yes, users can track their account login audit log under Settings > Security > Login History. This shows the timestamp, status (Success/Failed), browser, operating system, and IP address for all login attempts made over the last 90 days. Failed logins are flagged in red.",
+      "category": "Security"
+    },
+    {
+      "id": 78,
+      "question": "How do you handle password storage security?",
+      "answer": "Passwords are never stored in plain text. We hash and salt all passwords using the cryptographically secure Argon2id key derivation function. This algorithm protects your credentials against offline brute-force and dictionary attacks. We also enforce strong complexity requirements on password changes.",
+      "category": "Security"
+    },
+    {
+      "id": 79,
+      "question": "Can I restrict account access to specific IP ranges?",
+      "answer": "Yes, IP Whitelisting is available on our Enterprise plan. Workspace administrators can define specific IP CIDR blocks (such as corporate VPN ranges or office office IPs) that users must log in from. Anyone trying to access the workspace from an unauthorized IP will be blocked.",
+      "category": "Security"
+    },
+    {
+      "id": 80,
+      "question": "How do I request a deletion of all my personal data?",
+      "answer": "You can request complete erasure of your personal data by submitting a formal request to privacy@taskflow.com. We will delete all information linked to your profile from active systems within 30 days of validation, in accordance with GDPR and CCPA requirements.",
+      "category": "Security"
+    },
+    {
+      "id": 81,
+      "question": "Does the system scan files for viruses during upload?",
+      "answer": "Yes, all files uploaded to our cloud storage are automatically piped through an isolated malware scanning engine. If a file is flagged as malicious, the upload is terminated, the file is destroyed immediately, and a notification is sent to the user and their workspace administrator.",
+      "category": "Security"
+    },
+    {
+      "id": 82,
+      "question": "What is Single Sign-On (SSO) and is it supported?",
+      "answer": "Single Sign-On (SSO) allows users to log into TaskFlow using their corporate identity provider. We support SAML 2.0 and OIDC integrations (such as Okta, Azure AD, Ping Identity, and Google Workspace) on our Enterprise plan, simplifying account lifecycle management for IT departments.",
+      "category": "Security"
+    },
+    {
+      "id": 83,
+      "question": "Are you PCI-DSS compliant for processing payments?",
+      "answer": "Yes, we do not store or process credit card details directly on our servers. All transaction billing is delegated to Stripe, which is a certified PCI-DSS Level 1 payment processor. Your payment methods are transmitted securely using tokenized Stripe elements.",
+      "category": "Security"
+    },
+    {
+      "id": 84,
+      "question": "How do you handle security breaches and notifications?",
+      "answer": "We have an Incident Response Plan that is audited annually. In the unlikely event of a security breach affecting customer data, we will contain the incident immediately, notify affected workspace owners via email within 72 hours of discovery, and post updates on status.taskflow.com.",
+      "category": "Security"
+    },
+    {
+      "id": 85,
+      "question": "How do I share a task board with external guests?",
+      "answer": "To share a board with external guests (like clients or contractors), click the 'Invite' button at the top-right of your board. Enter their email address, select 'Guest' as their role, and send the invite. Guests will only see the specific boards they are invited to and cannot view team settings.",
+      "category": "Collaboration"
+    },
+    {
+      "id": 86,
+      "question": "How do task comments and @mentions work?",
+      "answer": "To leave a comment on a task, open the task, scroll to the Activity section, and type in the box. You can mention a colleague by typing '@' followed by their name. Mentioned users will receive a desktop notification and email alert, directing them to the comment link.",
+      "category": "Collaboration"
+    },
+    {
+      "id": 87,
+      "question": "Can multiple people edit a task description simultaneously?",
+      "answer": "Yes, we support collaborative editing. If another user is actively modifying a task description, their profile bubble will float over the edit field, and you will see their changes appear in real time. To prevent conflict, individual paragraphs are locked when edited.",
+      "category": "Collaboration"
+    },
+    {
+      "id": 88,
+      "question": "How do I see who is currently online in the workspace?",
+      "answer": "Online team members display a small green dot over their avatar icons in the top navigation bar. You can hover over these avatars to see what active board they are viewing, or select their profile to check their local time zone and active task assignments.",
+      "category": "Collaboration"
+    },
+    {
+      "id": 89,
+      "question": "Can I assign a single task to multiple team members?",
+      "answer": "Yes, task details views support multiple assignees. Click the 'Assignees' field in the task details panel and select as many team members as needed. Each assignee will be added to the task notifications and will have the task listed in their personal 'My Tasks' dashboard.",
+      "category": "Collaboration"
+    },
+    {
+      "id": 90,
+      "question": "How do workspace templates help collaborative project design?",
+      "answer": "Workspace templates allow you to standardize project structures across different teams. By creating a template with defined columns, default tags, checklists, and document formats, any department can launch new projects that align with company guidelines, ensuring collaboration remains consistent.",
+      "category": "Collaboration"
+    },
+    {
+      "id": 91,
+      "question": "How do I set up a shared document workspace?",
+      "answer": "You can create shared document wikis by clicking the 'Docs' tab on the sidebar. Document modules support folders, nested pages, and wiki formats. Multiple team members can write documents together, insert comments directly, and link documents to specific task cards.",
+      "category": "Collaboration"
+    },
+    {
+      "id": 92,
+      "question": "What is the differences between workspace members and guests?",
+      "answer": "Members have full access to create projects, invite users, and use standard integrations. Guests are restricted users, usually external freelancers, who must be manually assigned to specific projects. Guests cannot search the global employee directory or create new project boards.",
+      "category": "Collaboration"
+    },
+    {
+      "id": 93,
+      "question": "How do task dependencies block collaborative work?",
+      "answer": "Task dependencies indicate sequences. You can link tasks by adding a dependency (e.g. 'Task B blocks Task A'). If the assignee of Task B completes their work, the assignee of Task A receives a notification alert stating that their task is unblocked and ready for work.",
+      "category": "Collaboration"
+    },
+    {
+      "id": 94,
+      "question": "Can I track changes and audit comments on a project?",
+      "answer": "Yes, every project maintains a full activity log. By clicking the 'Activity' button on the project header, you can view a chronological list of actions, such as task creations, description updates, comment edits, file deletions, and column shifts, showing who performed each action.",
+      "category": "Collaboration"
+    },
+    {
+      "id": 95,
+      "question": "How do I create team departments in my workspace?",
+      "answer": "On Pro and Enterprise plans, administrators can create group teams (e.g. 'Engineering', 'Marketing') under Settings > Teams. Once set up, you can assign entire projects to a team, @mention a team to alert everyone, or configure user permissions globally for the group.",
+      "category": "Collaboration"
+    },
+    {
+      "id": 96,
+      "question": "How do I transfer task assignments if someone leaves?",
+      "answer": "To reassign tasks when a team member leaves, go to Settings > Team Management, select the user, and click 'Offboard User'. The offboarding wizard lists all active tasks assigned to the user and lets you transfer them to a single teammate or distribute them among coworkers.",
+      "category": "Collaboration"
+    },
+    {
+      "id": 97,
+      "question": "How do I switch between dark mode and light mode?",
+      "answer": "To toggle dark mode, click your profile avatar in the top-right corner, select 'Theme Options', and choose 'Dark', 'Light', or 'Sync with System'. Choosing 'Sync with System' automatically toggles your dashboard appearance based on your operating system preferences.",
+      "category": "Customization"
+    },
+    {
+      "id": 98,
+      "question": "Can I configure custom notification frequencies?",
+      "answer": "Yes, you can customize notifications in Settings > Notifications. You can select what triggers alert notifications (e.g., status updates, comments, mentions) and choose whether to receive them immediately via desktop push notifications, in a daily email digest, or not at all.",
+      "category": "Customization"
+    },
+    {
+      "id": 99,
+      "question": "How do I customize the default layout of my board?",
+      "answer": "To customize board layouts, click the 'Customize View' button in the project toolbar. You can toggle column widths, hide or show specific fields (like assignees, due dates, or custom tags), enable card cover images, or change task sorting rules to suit your flow.",
+      "category": "Customization"
+    },
+    {
+      "id": 100,
+      "question": "Can I set up custom branding and logos for my workspace?",
+      "answer": "Yes, Enterprise and Pro customers can upload custom logos and change the primary brand color under Settings > Workspace Branding. This logo is shown in the top header and on external shared project boards, giving clients a white-labeled experience.",
+      "category": "Customization"
+    },
+    {
+      "id": 101,
+      "question": "How do I create custom fields for tasks?",
+      "answer": "To add custom fields, open any task, click '+ Add Field', and select the field type (Text, Number, Dropdown, Date, checkbox). These custom fields appear on all tasks in the project and can be used to filter or sort cards on your dashboard.",
+      "category": "Customization"
+    },
+    {
+      "id": 102,
+      "question": "Can I create custom status columns for my project board?",
+      "answer": "Yes, you can rename, add, or delete column columns by clicking the column headers or selecting '+ Add Column' at the end of the board. You can also reorder columns by dragging and dropping them, or assign automation rules to trigger when cards enter a column.",
+      "category": "Customization"
+    },
+    {
+      "id": 103,
+      "question": "How do I customize keyboard shortcuts?",
+      "answer": "To view and customize shortcuts, press '?' anywhere in the app. A menu lists all active shortcuts. Pro users can edit these mappings, assigning custom hotkeys to frequent actions like task creation, search, column moves, and sidebar toggling.",
+      "category": "Customization"
+    },
+    {
+      "id": 104,
+      "question": "Can I change my default workspace home dashboard?",
+      "answer": "Yes, you can configure your default landing page in Settings > Preferences. You can choose to land on your personal 'My Tasks' dashboard, a specific project timeline, your shared Calendar module, or the global activity feed when launching the app.",
+      "category": "Customization"
+    },
+    {
+      "id": 105,
+      "question": "How do custom email templates work for automations?",
+      "answer": "When creating an automation that sends emails, you can customize the email templates. Our Pro plan includes a rich-text editor where you can insert dynamic variables (like task title, assignee name, and due date) to format custom HTML automated notifications.",
+      "category": "Customization"
+    },
+    {
+      "id": 106,
+      "question": "Can I hide the sidebar to increase workspace width?",
+      "answer": "Yes, you can collapse the sidebar by clicking the sidebar toggle icon in the top header (or pressing `[` on your keyboard). This collapses the sidebar into a compact menu bar, expanding the active project view to full screen on smaller monitors.",
+      "category": "Customization"
+    },
+    {
+      "id": 107,
+      "question": "How do I customize project card tags and colors?",
+      "answer": "To edit tags, open any task, hover over a tag, and click the pencil icon. Here you can edit the tag name, choose from a palette of 16 custom colors, or archive tags that are no longer needed across your workspace project.",
+      "category": "Customization"
+    },
+    {
+      "id": 108,
+      "question": "Does the system support multiple languages?",
+      "answer": "Yes, our user interface is translated into English, Spanish, French, German, Japanese, and Portuguese. You can change your language preferences in Settings > Preferences. The search indexes, task titles, and comments support unicode characters for all languages.",
+      "category": "Customization"
+    },
+    {
+      "id": 109,
+      "question": "What is your API rate limit for developer requests?",
+      "answer": "Our developer API enforces rate limits based on subscription plans. Pro plans are limited to 100 requests per minute, while Enterprise plans allow up to 1,000 requests per minute. If you exceed the rate limit, the API returns an HTTP 429 Too Many Requests response code.",
+      "category": "API & Webhooks"
+    },
+    {
+      "id": 110,
+      "question": "How do I configure and secure outbound webhooks?",
+      "answer": "To configure outbound webhooks, go to Settings > Webhooks, enter your endpoint URL, and select what event triggers the payload (e.g. task.created, task.deleted). To secure webhooks, we sign each payload with a unique signing secret key (X-TaskFlow-Signature header) to verify authenticity.",
+      "category": "API & Webhooks"
+    },
+    {
+      "id": 111,
+      "question": "Does the API support paginated responses?",
+      "answer": "Yes, all API listing endpoints (like GET /tasks or GET /projects) support cursor-based pagination. You can specify page limits by passing the `limit` query parameter, and retrieve the next batch of entries using the `starting_after` cursor token in the response metadata.",
+      "category": "API & Webhooks"
+    },
+    {
+      "id": 112,
+      "question": "How do I regenerate API access tokens?",
+      "answer": "To regenerate a token, go to Settings > Developer Options, find the token in the list, and click 'Regenerate'. This invalidates the old token immediately. Make sure to update your production integrations with the new token to avoid service disruptions.",
+      "category": "API & Webhooks"
+    },
+    {
+      "id": 113,
+      "question": "What format is used for webhook payloads?",
+      "answer": "All our outbound webhook payloads are delivered as serialized JSON data. The payload structures contain event types, action timestamps, actor details, and nested JSON representations of the affected resources (e.g. full task details for a task update event).",
+      "category": "API & Webhooks"
+    },
+    {
+      "id": 114,
+      "question": "How do webhooks handle failed delivery attempts?",
+      "answer": "If your webhook receiver endpoint is down or returns a non-2xx status, our system will retry the delivery up to 5 times over 24 hours using an exponential backoff schedule. If all retries fail, the webhook status is set to 'Failing' and administrators receive an email.",
+      "category": "API & Webhooks"
+    },
+    {
+      "id": 115,
+      "question": "Is there an SDK available for integrations?",
+      "answer": "Yes, we maintain official developer SDKs and libraries for Node.js, Python, Ruby, and Go. You can download and integrate these packages directly using npm, pip, gem, or go get. The SDK code is open source and hosted on GitHub.",
+      "category": "API & Webhooks"
+    },
+    {
+      "id": 116,
+      "question": "Can I query task comments via the API?",
+      "answer": "Yes, you can query, create, or delete task comments. The endpoint `GET /v1/tasks/{task_id}/comments` retrieves a chronological list of task comments, supporting pagination filters. You must use a token with read/write scopes to write comments.",
+      "category": "API & Webhooks"
+    },
+    {
+      "id": 117,
+      "question": "What is the differences between Personal Access Tokens and OAuth client keys?",
+      "answer": "Personal Access Tokens (PATs) are ideal for personal scripts and run with your user account privileges. OAuth 2.0 Client credentials are used by third-party application developers to request scopes from users, letting them log in securely without sharing passwords.",
+      "category": "API & Webhooks"
+    },
+    {
+      "id": 118,
+      "question": "Does the API support GraphQL queries?",
+      "answer": "Currently, we only support REST API endpoints. We are actively designing a GraphQL query endpoint to allow developer teams to query nested resource trees (like workspaces, projects, tasks, and assignees) in a single request, scheduled for release in late 2026.",
+      "category": "API & Webhooks"
+    },
+    {
+      "id": 119,
+      "question": "How do I filter API search requests by due date?",
+      "answer": "You can filter task queries by appending date query parameters. For example, `GET /v1/tasks?due_date[gte]=2026-01-01&due_date[lte]=2026-12-31` will retrieve all tasks with deadlines scheduled during the calendar year 2026.",
+      "category": "API & Webhooks"
+    },
+    {
+      "id": 120,
+      "question": "Can I request custom webhook events?",
+      "answer": "If you need a specific trigger that is not in Settings > Webhooks, you can write a request on our developer feedback board. As a workaround, you can listen to the generic `workspace.updated` event and filter the JSON payload locally to capture custom configurations.",
+      "category": "API & Webhooks"
+    }
+  ]
+}

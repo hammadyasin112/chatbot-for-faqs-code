@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ Bot — Ask Me Anything</title>
+    
+    <!-- Link to external stylesheet -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    
+    <!-- Google Fonts: Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Sci-Fi Cyber Grid overlay -->
+    <div class="cyber-grid"></div>
+
+    <!-- Triple pulsing ambient glow spheres -->
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+    <div class="ambient-glow glow-3"></div>
+
+    <div class="app-container">
+        
+        <!-- Sidebar Section (Frosted Glassmorphic Panel) -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="bot-avatar-large">
+                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM12 4C14.21 4 16 5.79 16 8C16 10.21 14.21 12 12 12C9.79 12 8 10.21 8 8C8 5.79 9.79 4 12 4ZM12 20C9.33 20 7.02 18.66 5.66 16.64C5.69 14.53 9.9 13.4 12 13.4C14.09 13.4 18.3 14.53 18.34 16.64C16.98 18.66 14.67 20 12 20Z" fill="url(#bot-grad)"/>
+                        <defs>
+                            <linearGradient id="bot-grad" x1="2" y1="2" x2="22" y2="22" gradientUnits="userSpaceOnUse">
+                                <stop stop-color="#818cf8" />
+                                <stop offset="1" stop-color="#c084fc" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+                <div class="bot-identity">
+                    <h1>FAQ Assistant</h1>
+                    <p class="subtitle">NLP Matching Engine</p>
+                </div>
+            </div>
+            
+            <div class="sidebar-content">
+                <!-- Owner Profile Card -->
+                <div class="owner-card">
+                    <div class="owner-glow"></div>
+                    <div class="owner-header">SYSTEM OWNER</div>
+                    <div class="owner-profile">
+                        <div class="owner-badge">👑</div>
+                        <div class="owner-info">
+                            <span class="owner-name">Hammad Yasin</span>
+                            <span class="owner-tag">Lead Architect</span>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Category Filters Section with search box -->
+                <div class="section-container">
+                    <h3 class="section-title">Explore Categories</h3>
+                    <div class="search-box-wrapper">
+                        <svg class="search-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                        </svg>
+                        <input type="text" id="sidebar-search" placeholder="Filter categories..." />
+                    </div>
+                    <div class="category-list" id="category-list">
+                        {% if categories %}
+                            {% for category in categories %}
+                                <button class="category-btn" data-category="{{ category }}">
+                                    <span class="category-name">{{ category }}</span>
+                                    <span class="category-count">{{ stats.faqs_per_category[category] if stats and stats.faqs_per_category else '0' }}</span>
+                                </button>
+                            {% endfor %}
+                        {% else %}
+                            <p class="empty-msg">No categories loaded.</p>
+                        {% endif %}
+                    </div>
+                </div>
+
+                <!-- Suggested Questions Section -->
+                <div class="section-container">
+                    <h3 class="section-title">Common Topics</h3>
+                    <div class="suggested-list">
+                        <button class="suggested-chip" onclick="handleSuggestionClick('How do I enable two-factor authentication (2FA)?')">How do I enable 2FA?</button>
+                        <button class="suggested-chip" onclick="handleSuggestionClick('What payment methods do you accept?')">What payment methods are accepted?</button>
+                        <button class="suggested-chip" onclick="handleSuggestionClick('Is all my uploaded data encrypted?')">Is uploaded data encrypted?</button>
+                        <button class="suggested-chip" onclick="handleSuggestionClick('Can multiple people edit a task description simultaneously?')">Simultaneous editing?</button>
+                        <button class="suggested-chip" onclick="handleSuggestionClick('How do I configure and secure outbound webhooks?')">Secure webhooks?</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="sidebar-footer">
+                <button class="clear-btn" id="clear-chat-btn">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M3 6h18M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M10 11v6M14 11v6"/>
+                    </svg>
+                    Clear Conversation
+                </button>
+            </div>
+        </aside>
+        
+        <!-- Main Chat Area (Glassmorphic) -->
+        <main class="chat-area">
+            <!-- Chat Header -->
+            <header class="chat-header">
+                <div class="chat-header-left">
+                    <div class="bot-avatar-small">
+                        <svg viewBox="0 0 24 24" fill="url(#bot-grad-sm)" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM12 4C14.21 4 16 5.79 16 8C16 10.21 14.21 12 12 12C9.79 12 8 10.21 8 8C8 5.79 9.79 4 12 4ZM12 20C9.33 20 7.02 18.66 5.66 16.64C5.69 14.53 9.9 13.4 12 13.4C14.09 13.4 18.3 14.53 18.34 16.64C16.98 18.66 14.67 20 12 20Z"/>
+                            <defs>
+                                <linearGradient id="bot-grad-sm" x1="2" y1="2" x2="22" y2="22" gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#818cf8" />
+                                    <stop offset="1" stop-color="#c084fc" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <div class="chat-header-info">
+                        <h2>TaskFlow Assistant</h2>
+                        <div class="status-indicator">
+                            <span class="status-dot"></span>
+                            <span class="status-text">Online</span>
+                        </div>
+                    </div>
+                </div>
+            </header>
+            
+            <!-- Chat Messages Container -->
+            <div class="chat-messages" id="chat-messages">
+                <!-- Welcome Card Overlay (Futuristic Glowing Grid) -->
+                <div class="welcome-card" id="welcome-card">
+                    <div class="welcome-card-header">
+                        <div class="welcome-logo">🤖</div>
+                        <h3>TaskFlow Cognitive Search</h3>
+                        <p>Leveraging high-dimensional vector spaces and TF-IDF representations to match operational topics instantly. Select a core node below or compose a freeform query.</p>
+                    </div>
+                    <div class="welcome-grid">
+                        <div class="welcome-feature" onclick="handleSuggestionClick('Is all my uploaded data encrypted?')">
+                            <span class="feature-icon">🛡️</span>
+                            <span class="feature-title">System Security</span>
+                        </div>
+                        <div class="welcome-feature" onclick="handleSuggestionClick('What payment methods do you accept?')">
+                            <span class="feature-icon">💳</span>
+                            <span class="feature-title">Billing Plans</span>
+                        </div>
+                        <div class="welcome-feature" onclick="handleSuggestionClick('How do I create and manage automation rules?')">
+                            <span class="feature-icon">⚡</span>
+                            <span class="feature-title">Automations</span>
+                        </div>
+                        <div class="welcome-feature" onclick="handleSuggestionClick('What is your API rate limit for developer requests?')">
+                            <span class="feature-icon">🔌</span>
+                            <span class="feature-title">APIs & Webhooks</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Initial Welcome Message from Bot -->
+                <div class="message bot">
+                    <div class="bot-avatar-bubble">
+                        <svg viewBox="0 0 24 24" fill="url(#bot-grad-bubble)" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM12 4C14.21 4 16 5.79 16 8C16 10.21 14.21 12 12 12C9.79 12 8 10.21 8 8C8 5.79 9.79 4 12 4ZM12 20C9.33 20 7.02 18.66 5.66 16.64C5.69 14.53 9.9 13.4 12 13.4C14.09 13.4 18.3 14.53 18.34 16.64C16.98 18.66 14.67 20 12 20Z"/>
+                            <defs>
+                                <linearGradient id="bot-grad-bubble" x1="2" y1="2" x2="22" y2="22" gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#818cf8" />
+                                    <stop offset="1" stop-color="#c084fc" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <div class="bubble">
+                        <div class="message-text">Greetings! I am the TaskFlow AI support terminal. Feel free to ask about permissions, billing limits, database encryption, webhook integration signatures, or dark mode configurations. What can I solve for you today?</div>
+                        <div class="meta-info">
+                            <span class="timestamp" id="welcome-timestamp">00:00</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Typing Indicator -->
+                <div class="typing-indicator" id="typing-indicator" style="display: none;">
+                    <div class="dot"></div>
+                    <div class="dot"></div>
+                    <div class="dot"></div>
+                </div>
+            </div>
+            
+            <!-- Dynamic Suggestions Tray -->
+            <div class="suggestions-tray" id="suggestions-tray" style="display: none;">
+                <!-- Filled dynamically by JavaScript -->
+            </div>
+            
+            <!-- Floating Input Capsule -->
+            <footer class="input-area">
+                <div class="input-wrapper">
+                    <input type="text" id="user-input" autocomplete="off" placeholder="Query system database or ask questions..." />
+                    <button class="send-btn" id="send-btn" aria-label="Send message">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="22" y1="2" x2="11" y2="13"></line>
+                            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                        </svg>
+                    </button>
+                </div>
+                <div class="input-hint">Enter to dispatch • Esc to clear console</div>
+            </footer>
+        </main>
+    </div>
+    
+    <!-- Link to JavaScript bundle -->
+    <script src="{{ url_for('static', filename='js/chat.js') }}"></script>
+</body>
+</html>
